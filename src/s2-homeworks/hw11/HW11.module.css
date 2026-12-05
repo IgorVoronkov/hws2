@@ -1,8 +1,26 @@
 .container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 42px 0 60px;
 }
 
 .wrapper {
+  display: flex;
+  align-items: center;
 }
 
 .number {
+  width: 33px;
+  flex-shrink: 0;
+  color: #000000;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+/* вторая подпись в строке стоит справа от слайдера */
+.number:last-child {
+  width: auto;
+  margin-left: 22px;
 }
